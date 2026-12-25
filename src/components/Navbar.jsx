@@ -99,7 +99,7 @@ const Navbar = () => {
                         className="hidden md:inline-block px-6 py-2.5 rounded-full border border-cyan-400 text-cyan-400 font-semibold hover:bg-cyan-400 hover:text-[#0a0f1c] transition duration-300"
                     >
                             Contact Me
-​                        </a>
+​                    </a>
                     </div>
                 </div>
 
