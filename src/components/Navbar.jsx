@@ -92,14 +92,14 @@ const Navbar = () => {
                             </NavLink>
                         ))}
 
-                        <Link
-                            to="/contact"
-                            onClick={() => setIsOpen(false)}
-                            className="text-center bg-cyan-400 text-[#0a0f1c] font-semibold py-3 rounded-full"
-                        >
-                            Hire Me
-                        </Link>
-
+                      <a
+                        href="https://t.me/pheaprothanapersonalacc"
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        className="hidden md:inline-block px-6 py-2.5 rounded-full border border-cyan-400 text-cyan-400 font-semibold hover:bg-cyan-400 hover:text-[#0a0f1c] transition duration-300"
+                    >
+                            Contact Me
+​                        </a>
                     </div>
                 </div>
 
