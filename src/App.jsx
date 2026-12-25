@@ -10,7 +10,7 @@ import Navbar from "./components/Navbar";
 import Footer from "./components/Footer";
 
 import Home from "./Page/Home";
-import AboutPage from "./Page/AboutPage";
+import Aboutpage from "./Page/Aboutpage";
 import SkillsPage from "./Page/SkillsPage";
 import ProjectPage from "./Page/ProjectPage";
 import ContactPage from "./Page/ContactPage";
@@ -27,7 +27,7 @@ const App = () => {
 
                     <Route path="/home" element={<Home />} />
 
-                    <Route path="/about" element={<AboutPage />} />
+                    <Route path="/about" element={<Aboutpage />} />
 
                     <Route path="/skills" element={<SkillsPage />} />
 
